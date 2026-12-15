@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Cache
+.pytest_cache/

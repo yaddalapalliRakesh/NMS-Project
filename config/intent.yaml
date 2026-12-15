@@ -1,0 +1,64 @@
+intent:
+  name: campus_role_based
+  description: "Role-Based Intent-Driven Network Management for Campus LAN"
+
+campus:
+  name: "REVA University"
+
+network:
+  management_protocol: netconf
+  device_type: cisco_ios_xe
+
+role_assignments:
+
+  teacher01:
+    role: teachers
+
+  student01:
+    role: students
+
+  guest01:
+    role: guests
+
+roles:
+
+  teachers:
+    vlan: 10
+    internet: true
+    academic_resources: true
+    internal_network: true
+    student_network: false
+    teacher_network: true
+    priority: high
+
+  students:
+    vlan: 20
+    internet: true
+    academic_resources: true
+    internal_network: false
+    student_network: true
+    teacher_network: false
+    priority: normal
+
+  guests:
+    vlan: 30
+    internet: true
+    academic_resources: false
+    internal_network: false
+    student_network: false
+    teacher_network: false
+    priority: low
+
+policies:
+  interface:
+    enabled: true
+    name: GigabitEthernet2
+    description: "Campus Role-Based Network"
+
+automation:
+  validate_before_apply: true
+  backup_before_change: true
+  verify_after_apply: true
+  detect_conflicts: true
+  detect_drift: true
+  audit_logging: true

@@ -1,0 +1,13 @@
+{
+    "timestamp": "2026-12-14T10:36:26.429390",
+    "intent_name": "campus_role_based",
+    "campus_name": "REVA University",
+    "execution_mode": "simulation",
+    "result": "SUCCESS",
+    "message": "Role-based intent processed and configuration generated successfully. Live drift detection was not performed.",
+    "roles": [
+        "teachers",
+        "students",
+        "guests"
+    ]
+}
